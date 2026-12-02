@@ -1,4 +1,12 @@
 export const journalPosts = [
+{
+    volume: "VOL.14",
+    title: "찬 바람이 불면 결국 찾게 되는 원단의 따뜻함",
+    subtitle: "남들 눈에 띄는 겉옷보다, 내 피부에 닿는 안감의 느낌이 더 중요해지는 계절에 대하여",
+    date: "2026.12.03",
+    href: "/journal/vol-14",
+    image: "/images/vol-14-hero.jpg",
+  },
     {
     volume: "VOL.13",
     title: "완벽한 무음보다 값비싼 소리의 질감",
