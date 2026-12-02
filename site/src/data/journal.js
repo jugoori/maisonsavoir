@@ -1,5 +1,13 @@
 export const journalPosts = [
 {
+    volume: "VOL.15",
+    title: "세상이 아무리 빨리 변해도, 결국 변하지 않는 것들에 대하여",
+    subtitle: "기술의 시대에 우리가 다시 '사람의 마음'과 '진짜 퀄리티'를 이야기하는 이유",
+    date: "2026.12.17",
+    href: "/journal/vol-15",
+    image: "/images/vol-15-hero.jpg",
+  },
+    {
     volume: "VOL.14",
     title: "찬 바람이 불면 결국 찾게 되는 원단의 따뜻함",
     subtitle: "남들 눈에 띄는 겉옷보다, 내 피부에 닿는 안감의 느낌이 더 중요해지는 계절에 대하여",
